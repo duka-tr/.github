@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://duka.tr"><img src="https://duka.tr/assets/duka-logo.svg" alt="duka.tr logo" width="80" height="80"></a>
+  <a href="https://duka.tr"><img src="https://duka.tr/assets/img/duka/logo.svg" alt="duka.tr logo" width="80" height="80"></a>
 </p>
 
 <h3 align="center">Simple apps that respect your privacy.</h3>
@@ -22,6 +22,11 @@
 
 - [**Diff**](https://github.com/duka-tr/diff): compare texts, JSON or XML entirely in your browser; nothing is
   uploaded. [Open](https://duka.tr/diff/)
+
+**Games**
+
+- **Sancaktar**: a medieval conquest game; lead your army into battle yourself and take the land from six
+  lords. Browser, in Turkish. [Play](https://duka.tr/games/sancaktar/) · [All games](https://duka.tr/games/)
 
 ### Principles
 
