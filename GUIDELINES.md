@@ -18,7 +18,7 @@ pages. Change them here first, then everywhere else.
 | | English | Türkçe |
 | --- | --- | --- |
 | **1** | **Your data stays with you.** Our products work on your own devices. Your data leaves them only when you choose to use a feature that needs it, and it is encrypted on the way. | **Veriniz sizde kalır.** Ürünlerimiz kendi cihazlarınızda çalışır. Verileriniz yalnızca buna ihtiyaç duyan bir özelliği kullanmayı seçtiğinizde cihazınızdan çıkar ve şifreli olarak taşınır. |
-| **2** | **No tracking.** We do not collect personal data. There are no analytics or tracking tools in anything we make. | **İzleme yok.** Kişisel veri toplamayız. Ürünlerimizde analiz ya da izleme araçları bulunmaz. |
+| **2** | **No tracking.** We do not collect personal data, and we add no analytics or tracking tools. If a component from another company sends anything of its own, the privacy policy names it and says what it sends. | **İzleme yok.** Kişisel veri toplamayız; ürünlerimize analiz ya da izleme aracı eklemeyiz. Başka bir şirketin bileşeni kendi başına bir şey gönderiyorsa, gizlilik politikası o bileşeni ve ne gönderdiğini açıkça yazar. |
 | **3** | **Transparency.** Each product's privacy policy lists every connection it makes and everything it keeps. Many of our products are open source, so you can check this yourself. | **Şeffaflık.** Her ürünün gizlilik politikası yaptığı her bağlantıyı ve sakladığı her şeyi listeler. Ürünlerimizin çoğu açık kaynaktır; bunu kendiniz de doğrulayabilirsiniz. |
 
 What this means in practice:
@@ -26,6 +26,9 @@ What this means in practice:
 - A product that needs a server (for example KeyWay shared vaults) says so plainly on its page, keeps the server
   optional where possible, encrypts the contents end to end, and lists in its privacy policy what the server stores.
 - Never promise more than the product does. "No servers" is only written for a product that has none.
+- Components from other companies (for example Google ML Kit) count as part of the product. If one sends data of its
+  own, even only diagnostics, the privacy policy names the component, says what it sends and to whom, and never
+  writes a plain "no analytics" for that product.
 - "No ads" is not an organization-wide promise. A product page says it when it is true for that product.
 - The website itself follows the same rules: no cookies, analytics, external fonts or third-party scripts.
 
@@ -333,7 +336,7 @@ Both languages on one page, Turkish first, with `#turkce` and `#english` anchors
 4. Network connections / Ağ bağlantıları — every connection, one by one
 5. Third-party services / Üçüncü taraf hizmetler
 6. Permissions / İzinler — if any
-7. Ads and analytics / Reklam ve analiz
+7. Ads and analytics / Reklam ve analiz — ours, and anything a third-party component sends of its own
 8. Children / Çocuklar
 9. Changes / Değişiklikler
 10. Contact / İletişim — support@duka.tr

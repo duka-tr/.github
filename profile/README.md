@@ -26,7 +26,8 @@
 
 - **Your data stays with you.** Our products work on your own devices. Your data leaves them only when you choose to
   use a feature that needs it, and it is encrypted on the way.
-- **No tracking.** We do not collect personal data. There are no analytics or tracking tools in anything we make.
+- **No tracking.** We do not collect personal data, and we add no analytics or tracking tools. If a component from
+  another company sends anything of its own, the privacy policy names it and says what it sends.
 - **Transparency.** Each product's privacy policy lists every connection it makes and everything it keeps. Many of
   our products are open source, so you can check this yourself.
 
