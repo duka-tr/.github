@@ -16,7 +16,7 @@
 - [**Duo**](https://duka.tr/duo/): send files and messages between your own devices on the same network, end-to-end
   encrypted. Windows and Android. [Source](https://github.com/duka-tr/duo)
 - [**KeyWay**](https://duka.tr/keyway/): a fast, encrypted password vault for your system logins. Windows.
-  [Privacy](https://duka.tr/keyway/privacy/)
+  [Source](https://github.com/duka-tr/keyway)
 - [**Diff**](https://duka.tr/diff/): compare texts, JSON or XML entirely in your browser; nothing is uploaded. Any
   browser. [Source](https://github.com/duka-tr/diff)
 - [**ScanRead**](https://duka.tr/scan-read/): translate the text on your screen instantly and offline, right where
