@@ -27,10 +27,13 @@ still exists in the latest version before reporting it.
 
 ## Scope
 
-The duka.tr apps process your data on your device and do not run servers that store user data. Reports are
-especially welcome about:
+The duka.tr apps process your data on your devices. Where a feature needs a server, such as KeyWay shared vaults
+with KeyWay Server, the contents are end-to-end encrypted and the product's privacy policy lists what the server
+keeps. Reports are especially welcome about:
 
 - data leaving the device or browser when it should not,
+- a server being able to read or change data it should only carry, or anything it stores beyond what the privacy
+  policy lists,
 - bypassing the Content Security Policy of the web tools,
 - problems in the update check or in downloaded files (for example, missing integrity checks).
 

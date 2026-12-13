@@ -5,7 +5,7 @@
 <h3 align="center">Simple apps that respect your privacy.</h3>
 
 <p align="center">
-  Ad-free mobile apps, desktop apps and web tools that keep your data on your device.<br>
+  Apps and web tools that keep your data on your own devices.<br>
   <a href="https://duka.tr">duka.tr</a> · <a href="mailto:support@duka.tr">support@duka.tr</a>
 </p>
 
@@ -13,33 +13,22 @@
 
 ### Products
 
-**Mobile apps**
-
-- [**ScanRead**](https://github.com/duka-tr/scan-read): translate the text on your screen instantly and offline,
-  right where the text is. Android. [Website](https://duka.tr/scanread/)
-
-**Desktop apps**
-
+- [**Duo**](https://duka.tr/duo/): send files and messages between your own devices on the same network, end-to-end
+  encrypted. Windows and Android. [Source](https://github.com/duka-tr/duo)
 - [**KeyWay**](https://duka.tr/keyway/): a fast, encrypted password vault for your system logins. Windows.
   [Privacy](https://duka.tr/keyway/privacy/)
-
-**Web tools**
-
-- [**Diff**](https://github.com/duka-tr/diff): compare texts, JSON or XML entirely in your browser; nothing is
-  uploaded. [Open](https://duka.tr/diff/)
-
-**Games**
-
-- **Sancaktar**: a medieval conquest game; lead your army into battle yourself and take the land from six
-  lords. Browser, in Turkish. [Play](https://duka.tr/games/sancaktar/) · [All games](https://duka.tr/games/)
+- [**Diff**](https://duka.tr/diff/): compare texts, JSON or XML entirely in your browser; nothing is uploaded. Any
+  browser. [Source](https://github.com/duka-tr/diff)
+- [**ScanRead**](https://duka.tr/scan-read/): translate the text on your screen instantly and offline, right where
+  the text is. Android. [Source](https://github.com/duka-tr/scan-read)
 
 ### Principles
 
-- **Your data stays on your device.** Everything runs on your phone, your computer or in your browser. No accounts,
-  and your data never reaches us.
-- **No ads or tracking.** No ads, analytics or tracking tools in anything we make.
-- **Transparency.** For every product we state plainly what it does with your data and where it connects. Some
-  products are also open source.
+- **Your data stays with you.** Our products work on your own devices. Your data leaves them only when you choose to
+  use a feature that needs it, and it is encrypted on the way.
+- **No tracking.** We do not collect personal data. There are no analytics or tracking tools in anything we make.
+- **Transparency.** Each product's privacy policy lists every connection it makes and everything it keeps. Many of
+  our products are open source, so you can check this yourself.
 
 ### Contributing and security
 
