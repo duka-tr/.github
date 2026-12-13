@@ -38,7 +38,7 @@ What this means in practice:
 | --- | --- |
 | Code, comments, commit messages, issues, repository documents | English |
 | Everything a user sees: app text, website, privacy policies, terms | English **and** Turkish |
-| README | `README.md` in English, plus `README.tr.md` in Turkish for public repositories |
+| README | `README.md` in English, plus `README.tr.md` in Turkish, in every repository, private ones included |
 | CHANGELOG | English |
 | GitHub release notes | English, followed by the Turkish version in a `<details>` block |
 | Store listings | English and Turkish |
